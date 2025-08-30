@@ -1,0 +1,29 @@
+{
+  "files": {
+    "main.css": "/static/css/main.0a854af1.css",
+    "main.js": "/static/js/main.a8db3abc.js",
+    "static/media/aiChatbot.png": "/static/media/aiChatbot.eedf4482b00416595c42.png",
+    "static/media/aiVoiceCloning.png": "/static/media/aiVoiceCloning.eedf4482b00416595c42.png",
+    "static/media/bookSell.png": "/static/media/bookSell.eedf4482b00416595c42.png",
+    "static/media/recomend.png": "/static/media/recomend.cdcc4d5b268cca3fa6cc.png",
+    "static/media/dogHolidayPage.png": "/static/media/dogHolidayPage.f4cc406101f9cabd990e.png",
+    "static/media/remove.png": "/static/media/remove.f4cc406101f9cabd990e.png",
+    "static/media/bookStore.png": "/static/media/bookStore.f76f92e3a9243181ee7e.png",
+    "static/media/Analytics.png": "/static/media/Analytics.92643ecb2f448f2ebc5f.png",
+    "static/media/aiLanguageDashboard.png": "/static/media/aiLanguageDashboard.64670777136bb9d21db4.png",
+    "static/media/docConversion.png": "/static/media/docConversion.64670777136bb9d21db4.png",
+    "static/media/houseDetecting.png": "/static/media/houseDetecting.64670777136bb9d21db4.png",
+    "static/media/jetHatCyberSecurity.png": "/static/media/jetHatCyberSecurity.64670777136bb9d21db4.png",
+    "static/media/multilingualVoice.png": "/static/media/multilingualVoice.64670777136bb9d21db4.png",
+    "static/media/ocr.png": "/static/media/ocr.64670777136bb9d21db4.png",
+    "static/media/pdfSearchable.png": "/static/media/pdfSearchable.64670777136bb9d21db4.png",
+    "static/media/suraj.jpeg": "/static/media/suraj.64670777136bb9d21db4.jpeg",
+    "index.html": "/index.html",
+    "main.0a854af1.css.map": "/static/css/main.0a854af1.css.map",
+    "main.a8db3abc.js.map": "/static/js/main.a8db3abc.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0a854af1.css",
+    "static/js/main.a8db3abc.js"
+  ]
+}
